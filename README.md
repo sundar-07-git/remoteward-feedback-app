@@ -42,7 +42,7 @@ test/export_service_test.dart     # CSV format test
 
 ## Setup and run
 
-Requires Flutter 3.24+. A ready-to-install debug APK is attached to the GitHub release, so you can try the app without building it.
+Requires Flutter 3.24+.
 
 To build it yourself, connect your own Firebase project (the Firebase config files are not committed):
 
